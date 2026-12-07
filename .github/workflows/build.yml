@@ -67,9 +67,9 @@ jobs:
       DEPS_RELEASE_PREFIX: deps-win-x64-v2-
       SUBMODULES_PREFIX: win-submodules-x64-v1-
       RUST_CACHE_PREFIX: win-twidget-rust-x64-v1-
-      CCACHE_PACKAGE: ccache-4.14.4-windows-x86_64
-      CCACHE_SHA256: e3084bd3660319dd27d561edb95e33a926b11ca1617985ea50ed8a2ec24fe80e
-      CCACHE_TAG: v4.14.4
+      CCACHE_PACKAGE: ccache-4.14.3-windows-x86_64
+      CCACHE_SHA256: c845c3d65be81954c75659145a522a793a27586bf940c5dcfe18af33fa1a67dd
+      CCACHE_TAG: v4.14.3
       # 冷依赖已迁至公开 Release，10 GB Actions Cache 全部留给热编译与子模块。
       CCACHE_MAXSIZE: 7G
       CCACHE_COMPRESSLEVEL: '4'
